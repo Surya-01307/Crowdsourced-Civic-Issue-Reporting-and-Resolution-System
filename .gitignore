@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual env
+venv/
+.env/
+
+# Node.js
+node_modules/
+build/
+dist/
+
+# Logs
+*.log
+
+# MacOS
+.DS_Store
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
